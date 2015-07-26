@@ -1,5 +1,5 @@
 ##Usage  
-Bullets describing situations **Multiple Choice Question** is good at addressing. 
+To Do: Add bullets describing situations **Multiple Choice Question** is good at addressing. 
 
 ###Layouts
 Single or spanned (full width).
