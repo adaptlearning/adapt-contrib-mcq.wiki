@@ -1,5 +1,5 @@
 ##Usage  
-+ The **Multiple Choice Question** is a tried and tested method for testing learners on a very wide range of topics. 
++ Assessments comprising **Multiple Choice Question**s are used globally to test learners on a very wide range of topics.
 
 ###Layouts
 Single or spanned (full width).
