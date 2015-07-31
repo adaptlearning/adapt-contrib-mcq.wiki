@@ -1,5 +1,5 @@
 ##Usage  
-To Do: Add bullets describing situations **Multiple Choice Question** is good at addressing. 
++ The **Multiple Choice Question** is a tried and tested method for testing learners on a very wide range of topics. 
 
 ###Layouts
 Single or spanned (full width).
