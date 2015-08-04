@@ -15,7 +15,7 @@ Here are some techniques for getting the most from **Multiple Choice Question**:
 
 + Feedback can be provided for correct, partially correct (for questions requiring more than one correct option to be identified) and incorrect responses. Alternatively feedback can be matched to each of the individual options and this can be used to provide very tailored.  
 
-+ If you're setting the question to have more than one correct response, be sure to provide _partlyCorrect feedback; otherwise, the question will be marked, but feedback won't be shown.
++ If you're setting the question to have more than one correct response, be sure to provide Partly Correct Feedback; otherwise, the question will be marked, but feedback won't be shown.
 
 + If the question is multiple attempts, consider using the first attempt feedback for an incorrect response as a means of providing a hint.  
 
