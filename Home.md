@@ -1,4 +1,4 @@
-#Multiple Choice Question (MCQ)
+# Multiple Choice Question (MCQ)
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/mcq01.gif" alt="Multiple Choice Question in action" align="right"> **Multiple Choice Question (MCQ)** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
@@ -6,7 +6,7 @@ Possible answers are accompanied by a radio button or checkbox, depending on whe
 
 [Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-mcq/wiki/Usage-and-Tips)
 
-##Installation
+## Installation
 
 As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **MCQ** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
@@ -18,7 +18,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
-##Settings  
+## Settings  
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **MCQ** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
@@ -77,6 +77,6 @@ contains values for three types of answers: **Correct**, **Incorrect**, and **Pa
 >>**Partly Correct Not Final** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.     
 <div float align=right><a href="#top">Back to Top</a></div>
 
-##Limitations
+## Limitations
  
 No known limitations. 
