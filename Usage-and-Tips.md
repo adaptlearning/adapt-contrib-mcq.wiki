@@ -1,13 +1,13 @@
-##Usage  
+## Usage  
 + Assessments comprising **Multiple Choice Question**s are used globally to test learners on a very wide range of topics.
 
-###Layouts
+### Layouts
 Single or spanned (full width).
 
-###Mobile fall-back
+### Mobile fall-back
 If spanned, it will resize to a single width
 
-##Tips
+## Tips
 
 Here are some techniques for getting the most from **Multiple Choice Question**:  
 
@@ -20,7 +20,7 @@ Here are some techniques for getting the most from **Multiple Choice Question**:
 + If the question is multiple attempts, consider using the first attempt feedback for an incorrect response as a means of providing a hint.  
 
 
-###General tips on writing MCQ questions:  
+### General tips on writing MCQ questions:  
 
 + Ensure the question stem is clear and unambiguous, providing the necessary context to ensure the correct answer(s) can be identified.  
 
@@ -58,7 +58,7 @@ Europa
 Phobos  
 Titan (correct)  
 
-###General tips on using questions:  
+### General tips on using questions:  
 
 + Consider using questions early in the page to help increase engagement and get the learner reflecting on the topic at hand. This approach helps to engage any existing knowledge as well as provide the learner to self-assess on their current level of understanding. Questions pitched at the right level and accompanied by well-crafted feedback can help create conditions for learning by making clear any existing gaps in knowledge and reinforce the relevance of the training available on the rest of the page.  
 
